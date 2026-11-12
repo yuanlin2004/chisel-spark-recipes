@@ -19,6 +19,8 @@ These recipes come from [Chisel](https://github.com/yuanlin2004/chisel), which a
 
 Each recipe has its own page with its speed, quality, spark-arena entries and run command, and a folder under [`results/`](results/) with the raw benchmark and quality files, the versions used, and how to reproduce them. A published recipe and its results never change; a better result is a new recipe.
 
+Independent analysis: [Fewer Bytes, More Tokens: How Qwen3.8-27B Decodes Six Times Faster on a DGX Spark](https://mdjawad.com/posts/dgx-spark-bandwidth-wall/) by MdJawad (Oct 31, 2026) breaks down where chisel-nvfp4-dflash2-replay's speed on Qwen3.8-27B comes from, measured on their own DGX Spark.
+
 ## Run a recipe
 
 With [sparkrun](https://github.com/spark-arena/sparkrun):

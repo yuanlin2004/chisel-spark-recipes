@@ -34,4 +34,6 @@ The recipe ([chisel-nvfp4-dflash2-replay.yaml](chisel-nvfp4-dflash2-replay.yaml)
 
 **On spark-arena**: [sub1792119669798](https://spark-arena.com/benchmark/sub1792119669798), 60.6 tok/s on the leaderboard's ranking test (128-token generation at 16k context, 2 users); 1 user: 42.2 tok/s and 2,158 tok/s prefill with no context, 29.5 tok/s at 100k context. Listed; 1st among single-Spark Qwen3.8-27B entries on that test (Oct 17, 2026).
 
+**Independent analysis**: [Fewer Bytes, More Tokens: How Qwen3.8-27B Decodes Six Times Faster on a DGX Spark](https://mdjawad.com/posts/dgx-spark-bandwidth-wall/) by MdJawad (Oct 31, 2026) measures this recipe on their own DGX Spark and separates the gain of each stage, from plain NVFP4 decoding to the full recipe.
+
 [All Qwen3.8-27B recipes](README.md) · [All recipes](../../README.md)
